@@ -1,4 +1,4 @@
-# Welcome to the ADS-B Feeder Project wiki! :airplane:
+# The ADS-B Feeder Project wiki :airplane:
 
 ## Obtaining And Using This Software
 
@@ -18,7 +18,7 @@ If you chose to install the web portal you will need to specify the latitude and
 
     sudo nano /etc/default/dump1090-mutability
 
-Within this file set the latitude and longitude of your receiver by specifying them within the following variables. LAT would by the latitude of your receiver and LON the longitude.
+Within this file set the latitude and longitude of your receiver by specifying them within the following variables. LAT would by the latitude of your receiver and LON the longitude. You can get the latitude and longitude for your address by using this page on my main web site. https://www.swiftbyte.com/toolbox/geocode 
 
     # If set, supplies a reference location for local position decoding.
     LAT=""
