@@ -28,6 +28,18 @@ Once you are done editing this file save it and restart dump1090-mutability.
 
     sudo /etc/init.d/dump1090-mutability restart
 
+#### Display Temperature And Range Graphs Using The Metric System
+
+The scripting is already in place to make these graphs metric instead of imperial but they have to be manually switched on. TO switch these graphs to metric simply comment out the following lines in the file make-collectd-graphs.sh.
+
+    temp_graph_imperial /var/www/html/graphs/system-$2-temperature-$4.png /var/lib/collectd/rrd/$1/table-$2 "$3" "$4" "$5"
+    range_graph_imperial /var/www/html/graphs/dump1090-$2-range-$4.png /var/lib/collectd/rrd/$1/dump1090-$2 "$3" "$4" "$5"
+
+Then uncomment the following lines.
+
+    #temp_graph_metric /var/www/html/graphs/system-$2-temperature-$4.png /var/lib/collectd/rrd/$1/table-$2 "$3" "$4" "$5"
+    #range_graph_metric /var/www/html/graphs/dump1090-$2-range-$4.png /var/lib/collectd/rrd/$1/dump1090-$2 "$3" "$4" "$5"
+
 #### Displaying The wlan0 Bandwidth Graph
 
 By default the bandwidth graph displayed is one monitoring the Ethernet interface of your system in particular the interface named eth0. If you wish to display a graph showing bandwidth statistics for your wireless interface, generally named wlan0 you will need to uncomment a few items manually in order to do so. While making these changes feel free to comment out the corresponding lines regarding eth0 if you do not wish to display the bandwidth graph for the eth0 interface any longer.
