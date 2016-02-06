@@ -1,41 +1,7 @@
-The following outlines steps needed to customize the portal to either make use of the metric system or enable bandwidth graphs for a WiFi connected device.
+A web based interface has been added allowing you to administer portal features.
 
-#### Display Temperature And Range Graphs Using The Metric System
+Address: http://www.domain.com/admin/
+Default Login: admin
+Default Password: adsbfeeder
 
-The scripting is already in place to make these graphs metric instead of imperial but they have to be manually switched on. To switch these graphs to metric simply comment out the following lines in the file make-collectd-graphs.sh.
-
-    temp_graph_imperial /var/www/html/graphs/system-$2-temperature-$4.png /var/lib/collectd/rrd/$1/table-$2 "$3" "$4" "$5"
-    range_graph_imperial /var/www/html/graphs/dump1090-$2-range-$4.png /var/lib/collectd/rrd/$1/dump1090-$2 "$3" "$4" "$5"
-
-Then uncomment the following lines.
-
-    #temp_graph_metric /var/www/html/graphs/system-$2-temperature-$4.png /var/lib/collectd/rrd/$1/table-$2 "$3" "$4" "$5"
-    #range_graph_metric /var/www/html/graphs/dump1090-$2-range-$4.png /var/lib/collectd/rrd/$1/dump1090-$2 "$3" "$4" "$5"
-
-#### Displaying The wlan0 Bandwidth Graph
-
-By default the bandwidth graph displayed is one monitoring the Ethernet interface of your system in particular the interface named eth0. If you wish to display a graph showing bandwidth statistics for your wireless interface, generally named wlan0 you will need to uncomment a few items manually in order to do so. While making these changes feel free to comment out the corresponding lines regarding eth0 if you do not wish to display the bandwidth graph for the eth0 interface any longer.
-
-In ~/adsb-feeder/build/portal/graphs/make-collectd-graphs.sh you need to uncomment the following lines.
-
-    wlan0_graph /var/www/html/graphs/system-$2-wlan0_bandwidth-$4.png /var/lib/collectd/rrd/$1/interface-wlan0 "$3" "$4" "$5"
-
-The following line will also need to be uncommented in the file /etc/collectd/collectd.conf.
-
-    Interface "wlan0"
-
-Now restart collectd.
-
-    sudo /etc/init.d/collectd restart
-
-Finally open the file /var/www/html/graphs/index.html and uncomment the following block of HTML and lines of JavaScript.
-
-    <div class="col-md-6 text-center">
-        <a id ="system-wlan0_bandwidth-link" href="#">
-            <img id="system-wlan0_bandwidth-image" class="img-responsive" src="#" alt="Wlan0 Bandwidth Usage">
-        </a>
-    </div>
-    ...
-    $("#system-wlan0_bandwidth-image").attr("src", "system-" + $hostName + "-wlan0_bandwidth-" + $timeFrame + ".png?time=" + $timestamp);
-    ...
-    $("#system-wlan0_bandwidth-image").attr("href", "system-" + $hostName + "-wlan0_bandwidth-" + $timeFrame + ".png");
+After logging in for the first time you will be asked to change this password.
