@@ -30,6 +30,6 @@ During the dump978 setup process if dump1090 is present you will be asked to spe
 
 #### Enable Logging (OPTIONAL)
 
-By default dump978 logging is turned off. If you would like to enable logging the scripting is already in place and only needs to be uncommented. In order to do so open the file ~/adsb-feeder/build/dump978//dump978-maint.sh in your favorite text editor. Uncomment all the lines following the line "# Start with logging." up to before the line "# Start without logging." by removing the # in front of the lines. Next comment out all the lines under the line "# Start with logging." by placing #'s in front of each line.
+By default dump978 logging is turned on. If you would like to disable logging the scripting is already in place and only needs to be uncommented. In order to do so open the file ~/adsb-feeder/build/dump978//dump978-maint.sh in your favorite text editor. Uncomment all the lines following the line "# Start without logging." by removing the # in front of the lines. Next comment out all the lines under the line "# Start with logging." up to the line "# Start without logging." by placing #'s in front of each line.
 
 After making the changes it is best to reboot your device in order to make sure the new maintenance script lines are used to execute rtl_sdr to listen for 978MHz signals.
