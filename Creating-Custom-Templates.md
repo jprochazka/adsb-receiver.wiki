@@ -173,7 +173,7 @@ For easier reference the page variables are broken down by the page they pertain
 
 * title [string] _The title of the page being accessed. (In this case the title of the post.)_
 * postTitle [string] _The title of the post._
-* postdate [date] _The date the post was created._
+* postdate [string] _The date the post was created._
 * postAuthor [string] _The post authors name._
 * postContents [string] _The contents of the post._
 
