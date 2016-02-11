@@ -5,6 +5,9 @@
 * [Areas](#areas)
   * [Master Template](#master-template)
   * [Page Template](#page-templates)
+* [Variables](#variables)
+  * [Settings](#settings)
+  * [Page Variables](#page-variables)
 
 # Areas
 
@@ -39,3 +42,21 @@ Empty tags need to be formatted like so with "name" being the name of the area.
     {area:name/}
 
 Page templates have access to all data made available by the template system as well as the corresponding PHP file. Specifics on the data available will be covered later on in this documentation.
+
+# Variables
+
+The template system is capable of replacing certain tags with variables containing data stored within the system's data stores such as settings, data made available by the template system itself, as well as data passed to the template system from the corresponding PHP page. Specific tags will need to be used depending on the type of data you wish to display.
+
+## Settings
+
+In order to display or use data stored as an application setting you will need to use the setting tag. Using the setting tag will pull data stored within settings.xml by replacing "name" with the name of the setting in the following example and allow you to display the setting within the rendered page. A list of available settings is available later on in this documentation.
+
+    {setting:name}
+
+> Always be careful when displaying settings to ensure you are not displaying ones which may display data you do not wish displayed to the public and/or may result in a security risk if this information was made know to the public.
+
+Settings can also be queried and used within statements such as ifs. This is useful for showing or not showing sections of a template depending on what a setting is set to. In this case the setting is asked for using basically the same format as above minus the brackets. The following is an example of using a setting to show or hide a link depending on the "enableBlog" setting's value.
+
+    {if setting:enableBlog eq TRUE}<li id="blog-link"><a href="/blog.php">Blog</a></li>{/if}
+
+## Page Variables
