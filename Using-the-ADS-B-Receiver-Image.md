@@ -49,7 +49,7 @@ Select the first option to resize your disk from the menu and confirm you wish t
 
 Once the device as finished the reboot process log into the device again using the above credentials. Execute the following command to begin configuring dump1090-mutability using the ADS-B Receiver setup scripts.
 
-    cd ~; ./install.sh
+    cd ~/adsb-feeder/; ./install.sh
 
 You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
 
@@ -63,7 +63,7 @@ The ADS-B Receiver scripts are capable of installing additional software which c
 
 To install additional software execute the following command once again and select the software you wish to install.
 
-    cd ~; ./install.sh
+    cd ~/adsb-feeder/; ./install.sh
 
 ## ADS-B Receiver Web Portal
 
