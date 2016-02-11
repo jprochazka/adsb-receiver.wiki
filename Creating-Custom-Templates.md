@@ -15,6 +15,12 @@
 * [Available Variables](#available-variables)
     * [Settings Variables](#settings-variables)
     * [Page Variables](#page-variables)
+        * [blog.php](#blogphp)
+        * [dump1090.php](#dump1090php)
+        * [dump978.php](#dump978php)
+        * [graphs.php](#graphsphp)
+        * [post.php](#postphp)
+        * [system.php](#systemphp)
     * [Template Variables](#template-variables)
 
 # Areas
