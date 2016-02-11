@@ -12,6 +12,10 @@
   * [If](#if)
   * [Foreach](#foreach)
   * [For](#for)
+* [Available Variables](#available-variables)
+    * [Settings Variables](#settings-variables)
+    * [Page Variables](#page-variables)
+    * [Template Variables](#template-variables)
 
 # Areas
 
@@ -108,7 +112,7 @@ The following is an example of a foreach statement which loops through an array 
     <div>{post->contents}</div>
     {/foreach}
 
-#For
+## For
 
 A for loop is used to specify iteration. Generally it is used to repeat something until a counter has reached a specified stopping point. The pagination feature used by the default template when visiting the blog page is a prime example of it's usage. The following is a snippet taken from the default template showing the usage of a for statement.
 
@@ -117,3 +121,60 @@ A for loop is used to specify iteration. Generally it is used to repeat somethin
         <li><a href="blog.php?page={pageNumber}">{pageNumber}</a></li>
         {/for}
     </ul>
+
+# Available Variables
+
+The following is a list of all variables made available including settings, via the PHP files related to the page being requests, or via the template system. As well as listing the variable a brief description is provided as well.
+
+## Settings Variables
+
+* siteName [string] _The name of the site as set in the administration backend._
+* template [string] _The name of the template currently used._
+* defaultPage [string] _The page to which visitors are directed when visiting the root URL._
+* enableBlog [boolean] _Whether or not the blog link should be displayed._
+* enableInfo [boolean] _Whether or not the system information link should be displayed._
+* enableGraphs [boolean] _Whether or not the performance graphs link should be displayed._
+* enableDump1090 [boolean] _Whether or not the live dump1090 map link should be displayed._
+* enableDump978 [boolean] _Whether or not the live dump978 map link should be displayed._
+* enablePfclient [boolean] _Whether or not the Planefinder ADS-B Client web interface link should be displayed._
+* measurementRange [string] _The type of measurement to be used when displaying range._
+* measurementTemperature [string] _The type of measurement to be used when displaying temperature._
+* networkInterface [string] _The name of the selected primary network interface._
+
+## Page Variables
+
+For easier reference the page variables are broken down by the page they pertain to.
+
+### blog.php
+
+* title [string] _The title of the page being accessed._
+* blogPosts [array] _An array containing the blog posts to be displayed on this page._
+* pageLinks [integer] _The number of page links to be created for pagination._
+
+### dump1090.php
+
+* title [string] _The title of the page being accessed._
+
+### dump978.php
+
+* title [string] _The title of the page being accessed._
+
+### graphs.php
+
+* title [string] _The title of the page being accessed._
+
+### post.php
+
+* title [string] _The title of the page being accessed. (In this case the title of the post.)_
+* postTitle [string] _The title of the post._
+* postdate [date] _The date the post was created._
+* postAuthor [string] _The post authors name._
+* postContents [string] _The contents of the post._
+
+### system.php
+
+* title [string] _The title of the page being accessed._
+
+## Template Variables
+
+* pageId [string] _Outputs the page accessed minus the extension. (used mainly for CSS purposes.)_
