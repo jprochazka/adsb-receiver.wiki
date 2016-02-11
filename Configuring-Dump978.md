@@ -28,7 +28,7 @@ Once you have this information you can begin the installation.
 
 During the dump978 setup process if dump1090 is present you will be asked to specify which device is to be assigned to which decoder. When asked assign the index or serial number of the RTL-SDR device connected to your 1090MHz antenna as the Dump1090 Dongle. Then assign the index or serial number of the RTL-SDR device connected to your 978MHz antenna as the Dump978 Dongle.
 
-#### Enable Logging (OPTIONAL)
+#### Disable Logging (OPTIONAL)
 
 By default dump978 logging is turned on. If you would like to disable logging the scripting is already in place and only needs to be uncommented. In order to do so open the file ~/adsb-feeder/build/dump978//dump978-maint.sh in your favorite text editor. Uncomment all the lines following the line "# Start without logging." by removing the # in front of the lines. Next comment out all the lines under the line "# Start with logging." up to the line "# Start without logging." by placing #'s in front of each line.
 
