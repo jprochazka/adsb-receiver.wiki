@@ -8,6 +8,10 @@
 * [Variables](#variables)
   * [Settings](#settings)
   * [Page Variables](#page-variables)
+* [Statements](#statements)
+  * [If](#if)
+  * [Foreach](#foreach)
+  * [For](#for)
 
 # Areas
 
@@ -60,3 +64,48 @@ Settings can also be queried and used within statements such as ifs. This is use
     {if setting:enableBlog eq TRUE}<li id="blog-link"><a href="/blog.php">Blog</a></li>{/if}
 
 ## Page Variables
+
+Page variables contain data passed to the template system vis the requested pages PHP file. Page data available to one page generally will not be the same as that made available to another. That being said thing of page variables as variables specific to a single template. All available page variables listed under the page they are available to are listed later on in this document.
+
+Page variables work the same as settings variables. The only difference being the word "page" is displayed before the "name" of the variable being called for. The following is an example of how to display a page variable where name is the name of the variable to be displayed.
+
+    {page:name}
+
+> Some data passed as a page variable may be in the form of an array. These types of data are only useful for use in loops and are not meant to be displayed directly as shown above. The list of page variables found later in this document will outline which are arrays and which are not.
+
+As with settings variables page variables can be used in conditional statements such as ifs or for loops. The following is an example of a for loop using a page variable as an upper limit.
+
+    {for pageNumber eq 1 to page:pageLinks}
+        <li><a href="blog.php?page={pageNumber}">{pageNumber}</a></li>
+    {/for}
+
+# Statements
+
+The template system is able to handle logic inserted into a template by the designer in much the same way most programming languages allow. Currently simple if statements, foreach loops, and for loops are supported.
+
+## If
+
+An if statement uses a conditional statement which if proven true performs an operation. Currently the following operators are available when constructing your conditional statement.
+
+* "eq" which stands for equals.
+* "neq" standing for not equal.
+
+The following is an example of an if statement which displays a link to the blog homepage if the enableBlog setting is set to TRUE. If enableBlog setting is not set to true the link is not displayed.
+
+    {if setting:enableBlog eq TRUE}<li id="blog-link"><a href="/blog.php">Blog</a></li>{/if}
+
+## Foreach
+
+A foreach loops allows you to iterate through a collection of data. Generally these collections are in the form of arrays passed to the template system as page variables from the relating PHP file. The value for a specific key contained within the item currently being processed by the foreach loop can be displayed using the following tag format.
+
+    {item->key}
+
+The following is an example of a foreach statement which loops through an array containing the data making up a collection of blog posts and inserts this data in it's proper place within the HTML. It will continue to do so making copies of the outlined HTML with said data inserted until it has read all data contained within the array.
+
+    {foreach page:blogPosts as post}
+    <h2><a href="post.php?title={post->title}">{post->title}</a></h2>
+    <p>Posted <strong>{post->date}</strong> by <strong>{post->author}</strong>.</p>
+    <div>{post->contents}</div>
+    {/foreach}
+
+#For
