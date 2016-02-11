@@ -12,6 +12,7 @@
   * [If](#if)
   * [Foreach](#foreach)
   * [For](#for)
+* [Comments](#comments)
 * [Available Variables](#available-variables)
     * [Settings Variables](#settings-variables)
     * [Page Variables](#page-variables)
@@ -127,6 +128,17 @@ A for loop is used to specify iteration. Generally it is used to repeat somethin
         <li><a href="blog.php?page={pageNumber}">{pageNumber}</a></li>
         {/for}
     </ul>
+
+# Comments
+
+Template designers can place comments displaying information about their templates and/or to make notes for future reference directly within any template file. These comments will be removed when the template is rendered as to not send this extra data out to visitors to the site. To add a comment to your template starting at the beginning of the commend add {* and at the end *}. Comments can be a single line or multiple lines. The following is an example of both.
+
+    {* This is a single line comment... *}
+
+    {*
+    This is a comment
+    spread out over multiple lines...
+    *}
 
 # Available Variables
 
