@@ -51,7 +51,7 @@ Once the device as finished the reboot process log into the device again using t
 
     cd ~; ./install.sh
 
-You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://<IP_ADDRESS_OF_YOUR_DEVICE>/dump1090.php.
+You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
 
 _**It is highly advised that you change the default password at this time by running the following command.**_
 
@@ -67,7 +67,7 @@ To install additional software execute the following command once again and sele
 
 ## ADS-B Receiver Web Portal
 
-The ADS-B Receiver Web Portal can be accessed via your favorite web browser by going to the address http://<IP_ADDRESS_OF_YOUR_DEVICE>. In order to administrate the portal you will need to access the following address http://<IP_ADDRESS_OF_YOUR_DEVICE>/admin. The default login credentials for the administration area are as follows.
+The ADS-B Receiver Web Portal can be accessed via your favorite web browser by going to the address http://IP_ADDRESS_OF_YOUR_DEVICE. In order to administrate the portal you will need to access the following address http://IP_ADDRESS_OF_YOUR_DEVICE/admin. The default login credentials for the administration area are as follows.
 
 * Login: admin
 * Password: adsbfeeder
