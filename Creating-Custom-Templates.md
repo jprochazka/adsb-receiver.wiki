@@ -109,3 +109,11 @@ The following is an example of a foreach statement which loops through an array 
     {/foreach}
 
 #For
+
+A for loop is used to specify iteration. Generally it is used to repeat something until a counter has reached a specified stopping point. The pagination feature used by the default template when visiting the blog page is a prime example of it's usage. The following is a snippet taken from the default template showing the usage of a for statement.
+
+    <ul class="pagination">
+        {for pageNumber eq 1 to page:pageLinks}
+        <li><a href="blog.php?page={pageNumber}">{pageNumber}</a></li>
+        {/for}
+    </ul>
