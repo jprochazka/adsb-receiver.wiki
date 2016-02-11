@@ -4,7 +4,7 @@
 
 The first thing you will need to do is download the latest ADS-B Receiver from the project release page located [here](https://github.com/jprochazka/adsb-feeder/releases).
 
-The images are archived using 7-Zip to compress the image down to the smallest size possible in order to save space on the server as well as download time. This being said you will need to have 7-Zip or an archive extractor capable of decompressing 7-Zip archives. You can download 7-Zip for free from [7-Zip.org](http://www.7-zip.org).
+The images are archived using 7-Zip to compress the image down to the smallest size possible in order to save space on the server as well as to save on download time. This being said you will need to have 7-Zip or an archive extractor capable of decompressing 7-Zip archives. You can download 7-Zip for free from [7-Zip.org](http://www.7-zip.org).
 
 Once you have extracted the image file from the archive it is time to write the image to an SD card.
 
