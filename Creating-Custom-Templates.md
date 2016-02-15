@@ -105,6 +105,22 @@ The following is an example of an if statement which displays a link to the blog
 
     {if setting:enableBlog eq TRUE}<li id="blog-link"><a href="/blog.php">Blog</a></li>{/if}
 
+If statements can also include an {else} clause which displays the contents between the {else} tag and the [/if} tag if the if statement fails to resolve. And example of an if statement with an else clause is as follows.
+
+    {if setting:networkInterface eq eth0}
+    <div class="col-md-6 text-center">
+        <a id ="system-eth0_bandwidth-link" href="#">
+            <img id="system-eth0_bandwidth-image" class="img-responsive" src="#" alt="Bandwidth Usage (eth0)">
+        </a>
+    </div>
+    {else}
+    <div class="col-md-6 text-center">
+        <a id ="system-wlan0_bandwidth-link" href="#">
+            <img id="system-wlan0_bandwidth-image" class="img-responsive" src="#" alt="Bandwidth Usage (wlan0)">
+        </a>
+    </div>
+    {/if}
+
 ## Foreach
 
 A foreach loops allows you to iterate through a collection of data. Generally these collections are in the form of arrays passed to the template system as page variables from the relating PHP file. The value for a specific key contained within the item currently being processed by the foreach loop can be displayed using the following tag format.
