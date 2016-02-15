@@ -105,7 +105,7 @@ The following is an example of an if statement which displays a link to the blog
 
     {if setting:enableBlog eq TRUE}<li id="blog-link"><a href="/blog.php">Blog</a></li>{/if}
 
-If statements can also include an {else} clause which displays the contents between the {else} tag and the [/if} tag if the if statement fails to resolve. And example of an if statement with an else clause is as follows.
+If statements can also include an else clause which displays the contents between the {else} tag and the [/if} tag if the if the if statement is determined to be not true. And example of an if statement with an else clause is as follows.
 
     {if setting:networkInterface eq eth0}
     <div class="col-md-6 text-center">
