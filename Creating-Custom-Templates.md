@@ -1,5 +1,3 @@
-**NOTE: This feature is not yet available in the master branch.**
-
 # Contents
 
 * [Areas](#areas)
