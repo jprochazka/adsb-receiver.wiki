@@ -4,15 +4,16 @@
 
 **For new installations...**
 
+    sudo apt-get update
     sudo apt-get install git
-    git clone https://github.com/jprochazka/adsb-feeder.git
-    cd adsb-feeder
+    git clone https://github.com/jprochazka/adsb-receiver.git ~/adsb-receiver
+    cd ~/adsb-receiver
     chmod +x install.sh
     ./install.sh
 
 **Updating existing installations...**
 
-    cd ~/adsb-feeder
+    cd ~/adsb-receiver
     git fetch --all
     git reset --hard origin/master
     ./install.sh
