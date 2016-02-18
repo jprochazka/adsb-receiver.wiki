@@ -37,7 +37,7 @@ Instructions coming soon!
 Before powering on your device insert the SD card you just wrote the ADS-B Receiver image to into the device. Once this is done power on your device and wait for the operating system to boot up. Once the operating system has fully booted login to the device using the following credentials.
 
 * Login: pi
-* Password: adsbfeeder
+* Password: adsbreceiver
 
 ## Configuring your device.
 
@@ -70,7 +70,7 @@ To install additional software execute the following command once again and sele
 The ADS-B Receiver Web Portal can be accessed via your favorite web browser by going to the address http://IP_ADDRESS_OF_YOUR_DEVICE. In order to administrate the portal you will need to access the following address http://IP_ADDRESS_OF_YOUR_DEVICE/admin. The default login credentials for the administration area are as follows.
 
 * Login: admin
-* Password: adsbfeeder
+* Password: adsbreceiver
 
 You will be prompted to change this password the first time you log in. It is required that you do so in order to access any other portion of the administration area.
 
