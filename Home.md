@@ -1,4 +1,4 @@
-# The ADS-B Feeder Project wiki :airplane:
+# The ADS-B Receiver Project wiki :airplane:
 
 ## Obtaining And Using This Software
 
