@@ -2,7 +2,7 @@
 
 ## Downloading and extracting the image.
 
-The first thing you will need to do is download the latest ADS-B Receiver from the project release page located [here](https://github.com/jprochazka/adsb-feeder/releases).
+The first thing you will need to do is download the latest ADS-B Receiver from the project release page located [here](https://github.com/jprochazka/adsb-receiver/releases).
 
 The images are archived using 7-Zip to compress the image down to the smallest size possible in order to save space on the server as well as to save on download time. This being said you will need to have 7-Zip or an archive extractor capable of decompressing 7-Zip archives. You can download 7-Zip for free from [7-Zip.org](http://www.7-zip.org).
 
@@ -49,7 +49,7 @@ Select the first option to resize your disk from the menu and confirm you wish t
 
 Once the device as finished the reboot process log into the device again using the above credentials. Execute the following command to begin configuring dump1090-mutability using the ADS-B Receiver setup scripts.
 
-    cd ~/adsb-feeder/; ./install.sh
+    cd ~/adsb-receiver/; ./install.sh
 
 You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
 
@@ -63,7 +63,7 @@ The ADS-B Receiver scripts are capable of installing additional software which c
 
 To install additional software execute the following command once again and select the software you wish to install.
 
-    cd ~/adsb-feeder/; ./install.sh
+    cd ~/adsb-receiver/; ./install.sh
 
 ## ADS-B Receiver Web Portal
 
