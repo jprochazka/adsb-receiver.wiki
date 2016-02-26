@@ -206,7 +206,8 @@ For easier reference the page variables are broken down by the page they pertain
 ### system.php
 
 * title [string] _The title of the page being accessed._
-
-## Template Variables
+* flightAwareLink [string] _Generates a link to the receiver's FlightAware stats page._
+* planeFinderLink [string] _Generates a link to the receiver's Planefinder stats page._
+* flightRader24Link [string] _Generates a link to the receiver's FlightRadar24 stats page._## Template Variables
 
 * pageId [string] _Outputs the page accessed minus the extension. (used mainly for CSS purposes.)_
