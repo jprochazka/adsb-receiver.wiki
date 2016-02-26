@@ -172,6 +172,7 @@ The following is a list of all variables made available including settings, via 
 * enableFlightAwareLink [boolean] _Whether or not the FlightAware stats page link should be displayed._
 * enablePlaneFinderLink [boolean] _Whether or not the Planefinder stats page link should be displayed._
 * enableFlightRadar24Link [boolean] _Whether or not the FlightRadar24 stats page link should be displayed._
+* enableAdsbExchangeLink [boolean] _Whether or not the ADS-B Exchange link should be displayed._
 * flightAwareLogin [string] _The FlightAware login associated to this receiver._
 * flightAwareSite [string] _The FlightAware site number associated to this receiver._
 * planeFinderReceiver [string] _The Planefinder receiver ID for this receiver._
@@ -215,6 +216,7 @@ For easier reference the page variables are broken down by the page they pertain
 * title [string] _The title of the page being accessed._
 * flightAwareLink [string] _Generates a link to the receiver's FlightAware stats page._
 * planeFinderLink [string] _Generates a link to the receiver's Planefinder stats page._
-* flightRader24Link [string] _Generates a link to the receiver's FlightRadar24 stats page._## Template Variables
+* flightRader24Link [string] _Generates a link to the receiver's FlightRadar24 stats page._## Template Variables_
+* adsbExchangeLink [string] _Generates a link to the ADS-B Exchange website._
 
 * pageId [string] _Outputs the page accessed minus the extension. (used mainly for CSS purposes.)_
