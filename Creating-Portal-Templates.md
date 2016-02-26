@@ -169,6 +169,13 @@ The following is a list of all variables made available including settings, via 
 * enableDump1090 [boolean] _Whether or not the live dump1090 map link should be displayed._
 * enableDump978 [boolean] _Whether or not the live dump978 map link should be displayed._
 * enablePfclient [boolean] _Whether or not the Planefinder ADS-B Client web interface link should be displayed._
+* enableFlightAwareLink [boolean] _Whether or not the FlightAware stats page link should be displayed._
+* enablePlaneFinderLink [boolean] _Whether or not the Planefinder stats page link should be displayed._
+* enableFlightRadar24Link [boolean] _Whether or not the FlightRadar24 stats page link should be displayed._
+* flightAwareLogin [string] _The FlightAware login associated to this receiver._
+* flightAwareSite [string] _The FlightAware site number associated to this receiver._
+* planeFinderReceiver [string] _The Planefinder receiver ID for this receiver._
+* flightRader24Id [string] _The page ID for the Flightradar24 stats page for this receiver._
 * measurementRange [string] _The type of measurement to be used when displaying range._
 * measurementTemperature [string] _The type of measurement to be used when displaying temperature._
 * networkInterface [string] _The name of the selected primary network interface._
