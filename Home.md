@@ -20,4 +20,9 @@
 
 ### Some assembly may still be required...
 
+There is a new web based installer after installing the script.
+ Open browser address bar and insert
+
+[IP_ADDRESS_OF_YOUR_DEVICE]/admin/install.php
+
 [Read The Following](https://github.com/jprochazka/adsb-feeder/wiki/Configuring-Dump978) before installing dump978.
