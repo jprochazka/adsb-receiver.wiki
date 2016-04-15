@@ -30,6 +30,8 @@ Instructions coming soon!
 
 ### Mac OS
 
+**_Courtesy of @olekvi_**
+
 First you have to p7unzip the image, if you have [HomeBrew](http://brew.sh) you can just type the following into a terminal to install p7zip:
 
     brew install p7zip
