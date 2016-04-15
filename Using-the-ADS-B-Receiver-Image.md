@@ -30,7 +30,31 @@ Instructions coming soon!
 
 ### Mac OS
 
-Instructions coming soon!
+First you have to p7unzip the image, if you have [HomeBrew](http://brew.sh) you can just type the following into a terminal to install p7zip:
+
+    brew install p7zip
+
+Change directory to where you just downloaded the image, and run (edit adsb-receiver version number to match your downloaded image):
+
+    7z x adsb-receiver_2.0.0_raspbian-jessie-lite.7z 
+
+Insert your SD card into you card reader and type in:
+
+    diskutil list
+
+Find your SD cards name, it should be something like /dev/disk4
+
+> Make sure you got the right disk name, or you may overwrite one of your other disks!
+
+Unmount your SD card: (diskX should be replaced with the disk name you just found, like disk4):
+
+    diskutil unmountDisk /dev/diskX
+
+Write your image to the SD card (once again replace with correct version number and disk):
+
+    sudo dd bs=1m if=adsb-receiver_2.0.0_raspbian-jessie-lite.img of=/dev/diskX
+
+Sit back and relax, this will take quite some time
 
 ## Booting your device.
 
