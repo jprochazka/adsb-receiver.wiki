@@ -70,14 +70,3 @@ The ADS-B Receiver scripts are capable of installing additional software which c
 To install additional software execute the following command once again and select the software you wish to install.
 
     cd ~/adsb-receiver/; ./install.sh
-
-## ADS-B Receiver Web Portal
-
-The ADS-B Receiver Web Portal can be accessed via your favorite web browser by going to the address http://IP_ADDRESS_OF_YOUR_DEVICE. In order to administrate the portal you will need to access the following address http://IP_ADDRESS_OF_YOUR_DEVICE/admin. The default login credentials for the administration area are as follows.
-
-* Login: admin
-* Password: adsbreceiver
-
-You will be prompted to change this password the first time you log in. It is required that you do so in order to access any other portion of the administration area.
-
-> More information on using the ADS-B Receiver Web Portal will be made available soon.
