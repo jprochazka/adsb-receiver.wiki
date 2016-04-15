@@ -51,7 +51,13 @@ Once the device as finished the reboot process log into the device again using t
 
     cd ~/adsb-receiver/; ./install.sh
 
-You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
+You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. 
+
+After running ./install.sh the first time visit the following URL and supply the data asked for to complete the installation of the portal.
+
+    http://IP_ADDRESS_OF_YOUR_DEVICE/admin/install.php
+
+Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
 
 _**It is highly advised that you change the default password at this time by running the following command.**_
 
