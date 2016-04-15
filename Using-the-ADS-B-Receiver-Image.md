@@ -53,7 +53,7 @@ Once the device as finished the reboot process log into the device again using t
 
 You will be presented with questions regarding additional features which may be added as well as instructions on how to obtain any information needed. 
 
-After running ./install.sh the first time visit the following URL and supply the data asked for to complete the installation of the portal.
+After running ./install.sh the first time visit the following URL in your favorite web browser and supply the data asked for to complete the installation of the portal.
 
     http://IP_ADDRESS_OF_YOUR_DEVICE/admin/install.php
 
