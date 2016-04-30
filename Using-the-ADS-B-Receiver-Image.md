@@ -81,7 +81,7 @@ You will be presented with questions regarding additional features which may be 
 
 After running ./install.sh the first time visit the following URL in your favorite web browser and supply the data asked for to complete the installation of the portal.
 
-    http://IP_ADDRESS_OF_YOUR_DEVICE/admin/install.php
+    http://IP_ADDRESS_OF_YOUR_DEVICE/install/
 
 Once completed your ADS-B Receiver will be up and running receiving ADS-B data and displaying aircraft it is receiving data from at http://IP_ADDRESS_OF_YOUR_DEVICE/dump1090.php.
 
