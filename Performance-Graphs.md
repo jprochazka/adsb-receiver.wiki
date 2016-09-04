@@ -3,7 +3,7 @@
 
 ### How are the graphs made?
 - [collectd](https://github.com/collectd/collectd) - a system statistics collection daemon
-- [http://oss.oetiker.ch/rrdtool/](rrdtool) - A high performance data logging and graphing system for time series data
+- [rrdtool](http://oss.oetiker.ch/rrdtool/) - A high performance data logging and graphing system for time series data
 
 ### Where is the configuration file for the graphs?
 
