@@ -1,6 +1,6 @@
 # The ADS-B Receiver Project wiki :airplane:
 
-This wiki is a place to find important and commonly requested information pertaining to this project.
+This is a place to find important and commonly requested information about this project.
 
 ## Documentation
 
