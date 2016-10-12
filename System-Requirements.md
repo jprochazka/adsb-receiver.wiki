@@ -1,7 +1,3 @@
-# The ADS-B Receiver Project wiki :airplane:
-
-## System Requirements
-
 ### Operating System
 
 The project files should work on most any current Debian Jessie derived Linux distribution. The following is a list of such distribution on which the installation process has been tested by myself personally. There has been report from the community of success with other lesser known "device specific" distributions as well.
