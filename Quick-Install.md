@@ -16,7 +16,16 @@ _Please refer to the following [page](https://github.com/jprochazka/adsb-receive
 
 **Updating existing installations...**
 
+_Version 2.4.0 and newer_
+
     cd ~/adsb-receiver
+    ./install.sh
+
+_Versions prior to 2.4.0_
+
+    cd ~/adsb-receiver
+    git fetch --all
+    git reset --hard origin/master
     ./install.sh
 
 ### Portal setup...
