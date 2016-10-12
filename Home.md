@@ -4,9 +4,9 @@ This is a place to find important and commonly requested information about this 
 
 ## Documentation
 
-The setup section contains what you will need to know when setting up or upgrading your receiver. It is recommended that you review this information before beginning to setup your receiver. Some pages contain vital information on how to make certain things work properly before during and after setup is complete.
-
 ### Setup
+
+The setup section contains what you will need to know when setting up or upgrading your receiver. It is recommended that you review this information before beginning to setup your receiver. Some pages contain vital information on how to make certain things work properly before during and after setup is complete.
 
 * [[Quick Install]]
 * [[Using the ADS B Receiver Image]]
