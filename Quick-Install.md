@@ -16,12 +16,12 @@ _Please refer to the following [page](https://github.com/jprochazka/adsb-receive
 
 **Updating existing installations...**
 
-_Version 2.4.0 and newer_
+_Version 2.4.0 and newer:_
 
     cd ~/adsb-receiver
     ./install.sh
 
-_Versions prior to 2.4.0_
+_Versions released before 2.4.0:_
 
     cd ~/adsb-receiver
     git fetch --all
