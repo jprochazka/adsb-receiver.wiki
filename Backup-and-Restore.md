@@ -14,8 +14,10 @@ To backup / move / restore your data, take copies of the following directories.
 
 **If using Advanced Settings w/ MySQL**
 
-Backup MySQL Database - `mysqldump -uroot -p PORTAL_DATABASE_NAME > PORTAL_DATABASE_NAME.sql`
+Backup MySQL Database:  
+`mysqldump -uroot -p PORTAL_DATABASE_NAME > PORTAL_DATABASE_NAME.sql`
 
 To restore these files simply copy them into the same location once the new receiver is fully set up. Be sure to overwrite any files which already may exist with those you backed up.
 
-Restore MySQL Database - `mysql -uroot -p PORTAL_DATABASE_NAME < PORTAL_DATABASE_NAME.sql`
+Restore MySQL Database:  
+`mysql -uroot -p PORTAL_DATABASE_NAME < PORTAL_DATABASE_NAME.sql`
