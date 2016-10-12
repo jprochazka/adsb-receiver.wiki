@@ -5,7 +5,7 @@
 ### Setup
 
 * [[Quick Install]] _A minimal setup guide meant for those familiar with the setup process._
-* [[Using the ADS B Receiver Image]] _How to obtain, setup, and use the ADS-B Receiver Project Rasbian images._
+* [[Using the ADS B Receiver Image]] _Obtain, setup, and use the ADS-B Receiver Project Rasbian images._
 * [[System Requirements]] _A list of supported software and hardware needed to run these files._
 * [[Configuring dump978]] _It is important you refer to this page before choosing to setup dump978._
 * [[Setting Up a WiFi Connection]] _Instructions on how to setup a WiFi connection._
