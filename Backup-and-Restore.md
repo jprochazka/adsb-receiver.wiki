@@ -1,4 +1,4 @@
-Thanks to @jprochazka for writing the how to on your [website](https://www.adsbreceiver.net/forums/topic/historical-performace-data/). To backup / move / restore your data, take copies of the following directories. 
+To backup / move / restore your data, take copies of the following directories. 
 
 **Graph Data**
 
