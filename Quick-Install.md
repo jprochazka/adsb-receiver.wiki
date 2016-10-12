@@ -11,6 +11,9 @@ To setup your receiver run one of the following sets of commands and follow the 
     chmod +x install.sh
     ./install.sh
 
+_Please note that Raspbian Jessie Lite images are available for download as well._  
+_Please refer to the following [page](https://github.com/jprochazka/adsb-receiver/wiki/Using-the-ADS-B-Receiver-Image) for instructions on how to use these images_.
+
 **Updating existing installations...**
 
     cd ~/adsb-receiver
