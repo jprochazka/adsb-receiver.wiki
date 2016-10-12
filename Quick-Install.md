@@ -1,7 +1,3 @@
-# The ADS-B Receiver Project wiki :airplane:
-
-## Quick Install
-
 _Understand that the following instructions only give a 10,000 foot overview of the actual setup/upgrade process. If you are not very familiar with this software it is highly recommended that you read through the documentation thoroughly before continuing._
 
 To setup your receiver run one of the following sets of commands and follow the instructions presented to you.
