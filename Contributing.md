@@ -20,5 +20,5 @@ All pull requests should be made to the branch named after the version to which 
 
 * Please comment your code so others know exactly what your code is doing.
 * Indentation should be done using 4 spaces no tabs.
-* All environmental variables must be prefixed with ADSBRECEIVER_.
+* All environmental variables must be prefixed with `ADSBRECEIVER_`.
 * All imported environmental variables must be unset at some point in the scripts.
