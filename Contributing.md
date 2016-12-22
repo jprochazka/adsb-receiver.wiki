@@ -6,10 +6,10 @@ However there are a few guidelines I have put in place in order to keep everythi
 
 ## Branch Structure
 
-**master**
+**master**  
 The master branch must always remain in a stable condition and ready at all times for use by the public. Any pull requests to the master branch will not be excepted and will be ignored.
 
-**development branches**
+**development branches**  
 At any given time there will be at least two branches which the public is welcome to make pull requests to. Each of these branches will be named after the release they target. One targeting the next minor release and another targeting a bug fix release. If your submission pertains to a new feature it more than likely should be submitted to the minor release branch. If your submission pertains to a minor bug fix then the bug fix branch is what the pull request should target. Generally unless a bug is found which warrants the release of a new image contributions to the bug fix branch are merged directly into the master branch after testing.
 
 ## Pull Requests
