@@ -1,5 +1,7 @@
 _**Rough Draft**_
 
+For the latest news and information pertaining to the finer points of development visit the contributor forums located at https://www.adsbreceiver.net/forums/forum/contributors/.
+
 Contributions by the community are always welcome.
 
 However there are a few guidelines I have put in place in order to keep everything organized.
