@@ -73,7 +73,7 @@ The first thing you will need to do once the operating system has booted up is r
 
 Select the first option to resize your disk from the menu and confirm you wish to do so. Once it is done resizing you can exit the configuration utility at which point it will warn you that you need to reboot in order for the changes to take place. Be sure to follow these instructions and reboot you device now.
 
-Once the device as finished the reboot process log into the device again using the above credentials. Execute the following command to begin configuring dump1090-mutability using the ADS-B Receiver setup scripts.
+Once the device has finished the reboot process log into the device again using the above credentials. Execute the following command to begin configuring dump1090-mutability using the ADS-B Receiver setup scripts.
 
     cd ~/adsb-receiver/; ./install.sh
 
