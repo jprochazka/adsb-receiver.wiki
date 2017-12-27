@@ -54,9 +54,9 @@ Unmount your SD card: (diskX should be replaced with the disk name you just foun
 
 Write your image to the SD card (once again replace with correct version number and disk):
 
-    sudo dd bs=1m if=adsb-receiver_2.0.0_raspbian-jessie-lite.img of=/dev/diskX
+    sudo dd bs=1m if=adsb-receiver_2.0.0_raspbian-jessie-lite.img of=/dev/rdiskX
 
-Sit back and relax, this will take quite some time
+Make sure to use `rdiskX` instead of `diskX`. Raw mode is about twenty times faster.
 
 ## Booting your device.
 
