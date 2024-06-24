@@ -1,27 +1,3 @@
-# Contents
-
-* [Areas](#areas)
-  * [Master Template](#master-template)
-  * [Page Template](#page-templates)
-* [Variables](#variables)
-  * [Settings](#settings)
-  * [Page Variables](#page-variables)
-* [Statements](#statements)
-  * [If](#if)
-  * [Foreach](#foreach)
-  * [For](#for)
-* [Comments](#comments)
-* [Available Variables](#available-variables)
-    * [Settings Variables](#settings-variables)
-    * [Page Variables](#page-variables)
-        * [blog.php](#blogphp)
-        * [dump1090.php](#dump1090php)
-        * [dump978.php](#dump978php)
-        * [graphs.php](#graphsphp)
-        * [post.php](#postphp)
-        * [system.php](#systemphp)
-    * [Template Variables](#template-variables)
-
 # Areas
 
 Areas are snippets of HTML and template code which are defined within and taken from the page template and placed in a specified point within the master template.
