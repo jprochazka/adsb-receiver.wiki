@@ -1,3 +1,5 @@
+This document covers the templating system created for and utilized by the ADS-B Receiver Project Portal.
+
 # Areas
 
 Areas are snippets of HTML and template code which are defined within and taken from the page template and placed in a specified point within the master template.
