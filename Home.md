@@ -1,3 +1,3 @@
 # The ADS-B Receiver Project Wiki :airplane:
 
-Updated documentation coming soon.
+Please note that the information contained within this wiki is in the process of being updated.
