@@ -1,1 +1,2 @@
-Please note that the information contained within this wiki is in the process of being updated.
+More content to be added shortly.
+Until then feel free to browse what is already here!
