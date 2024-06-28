@@ -1,5 +1,11 @@
 # Creating Backups
 
+A script is available to automate the backup process.
+
+`adsb-receiver/bash/tools/portal_backup.sh`
+
+However, if you would like to manually backup your data...
+
 In order to create backup copies of your graph and/or non-MySQL related portal data you will want to make a copy of the following directories and all their contents. Be sure to store these copies in a safe place preferably separate from your ADS-B receiver's file system. 
 
 ## Graph Data
