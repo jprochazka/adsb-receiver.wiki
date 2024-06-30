@@ -8,8 +8,6 @@ Areas are snippets of HTML and template code which are defined within and taken 
 
 The master template contains the HTML in which areas defined in the page template are inserted. When a template is processed areas contained within the corresponding page template are inserted into the master template. There is no restriction on where the area tags are placed within the master template. Also there is no limit to the amount of areas allowed to be inserted into the master template from the page template.
 
-![Page area to master template illustration.](https://www.adsbreceiver.net/wp-content/uploads/2016/02/wiki-page-to-master-area.png)
-
 To define the place or places in which areas taken from the page template are to be located within the master template an area tag will need to be positioned somewhere within the master template. The master template area tag should look like the following with "name" being the name of the area taken from the page template to be placed within the master template.
 
     {area:name}
@@ -21,8 +19,6 @@ Master templates are able to use all the functionality available to page templat
 ## Page Templates
 
 Page templates contain areas which are inserted into the master template where a corresponding area tag is located when a page is rendered. All page data passed from the corresponding PHP file is available for use within the page template. As stated earlier a page template must contain all areas defined in the master template.
-
-![Page template.](https://www.adsbreceiver.net/wp-content/uploads/2016/02/wiki-page-template.png)
 
 Area tags containing content are formatted as follows with "name" being the name of the area, "..." the content contained within the area, and "{/area}" marking the end of that area's content.
 
