@@ -47,7 +47,7 @@ The following packages need to be installed in order to fulfill dependencies. Ru
 
 `pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
 
-> s development progresses the list of packages the project is dependent upon will grow so check back often!
+> As development progresses the list of packages the project is dependent upon will grow so check back often!
 
 ### Configure the Debugger
 
