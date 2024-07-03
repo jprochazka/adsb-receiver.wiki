@@ -12,8 +12,10 @@ The API can be developed and debugged in your favorite IDE as long as it support
 
 Clone the repository and checkout the `portal` branch.
 
-`git clone https://github.com/jprochazka/adsb-receiver`
-`git checkout portal`
+```
+git clone https://github.com/jprochazka/adsb-receiver`
+git checkout portal
+```
 
 ## IDE Setup (Visual Studio Code)
 
