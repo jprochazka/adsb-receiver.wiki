@@ -2,7 +2,7 @@ _**The ADS-B Portal API is currently in development.**_
 
 The ADS-B Portal API is the backend portion of the future version of the ADS-B Portal. It is meant to share data between the ADS-B Portal frontend as well as any other applications one wishes to develop to consume data gathered by the backend in regard to the ADS-B receiver on which it is installed. The API is being built to OpenAPI specifications so that an SDK can easily be generated to interface with the API using numerous programming languages.
 
-> You can track development progress in the portal branch located in this repository. There is currently no automated installation script available for the API. In order to test the API, you will either need to set it up manually or run it in your favorite IDE.
+> You can track development progress in the [portal branch](https://github.com/jprochazka/adsb-receiver/tree/portal) located in this repository. There is currently no automated installation script available for the API. In order to test the API, you will either need to set it up manually or run it in your favorite IDE.
 
 # Developers
 
