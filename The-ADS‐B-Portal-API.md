@@ -1,7 +1,62 @@
-# Development
+_**The ADS-B Portal API is currently in development.**_
 
-## Install Python Packages
+The ADS-B Portal API is the backend portion of the future version of the ADS-B Portal. It is meant to share data between the ADS-B Portal frontend as well as any other applications one wishes to develop to consume data gathered by the backend in regard to the ADS-B receiver on which it is installed. The API is being built to OpenAPI specifications so that an SDK can easily be generated to interface with the API using numerous programming languages.
 
-The following packages need to be installed in order to fulfill dependencies.
+> You can track development progress in the portal branch located in this repository. There is currently no automated installation script available for the API. In order to test the API, you will either need to set it up manually or run it in your favorite IDE.
+
+# Developers
+
+The API can be developed and debugged in your favorite IDE as long as it supports Python development. The following are instruction on how to set up the project in Visual Studio Code. Information on setting up a development environment on additional IDEs will be made available over time.
+
+## Clone the Repository
+
+Clone the repository and checkout the `portal` branch.
+
+`git clone https://github.com/jprochazka/adsb-receiver`
+`git checkout portal`
+
+## IDE Setup (Visual Studio Code)
+
+Visual Studio Code can be downloaded free from [here](https://code.visualstudio.com/Download).
+
+### Install Python and the Visual Studio Code Python Extension
+
+Make sure you have [Python](https://www.python.org/downloads/) installed along with the [Visual Studio Code Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) before continuing. To check if Python is installed run one of the following commands depending on the operating system you are doing your development or testing on.
+
+Linux/MacOS
+
+`python3 --version`
+
+Windows
+
+`python --version`
+
+Open Visual Studio Code and open the folder containing the backend code.
+
+`~/adsb-receiver/build/portal/backend`
+
+### Create A Virtual Environment
+
+You will next need to create a virtual environment in which the code will run. To do so open the Command Palette (`Ctrl+Shift+P`) and start typing "Python: Create Environment" to search for the proper command. After locating the command click on it. You will then be asked to select an environment. Now select `Venv` from the list. After doing so you will be presented with a list of interpreters installed on your computer. Select `Python 3.12.x` from this list.
+
+### Install Python Packages
+
+The following packages need to be installed in order to fulfill dependencies. Run the following command from a terminal within Visual Studio Code in order to download and install these requirements.
 
 `pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
+
+A> s development progresses the list of packages the project is dependent upon will grow so check back often!
+
+### Configure the Debugger
+
+In order to debug the application, you will need to open the Run and Debug (`Ctrl+Shift+D`) view. One open you should see a link stating "create a launch.json file" which you will need to click. Select "Flask" from the Command Palette when presented. A new launch.json file will be created which tells Visual Studio code how to run and debug the application.
+
+To start debugging the application press `F5`. 
+
+To stop debugging press `Ctrl+C` in the terminal.
+
+# Debugging and Documentation
+
+Once the application is running a Swagger UI page is available offering documentation and a way to test the API.
+
+`http://127.0.0.1:5000/api/docs`
