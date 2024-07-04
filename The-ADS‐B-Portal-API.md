@@ -43,7 +43,7 @@ You will next need to create a virtual environment in which the code will run. T
 
 ### Install Python Packages
 
-The following packages need to be installed in order to fulfill dependencies. Run the following command from a terminal within Visual Studio Code in order to download and install these requirements.
+The following packages need to be installed in order to fulfill dependencies. Run the following command in the terminal within Visual Studio Code in order to download and install these requirements.
 
 `python -m pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
 
@@ -51,13 +51,13 @@ The following packages need to be installed in order to fulfill dependencies. Ru
 
 ### Configure the Debugger
 
-In order to debug the application, you will need to open the Run and Debug (`Ctrl+Shift+D`) view. One open you should see a link stating "create a launch.json file" which you will need to click. Select "Flask" from the Command Palette when presented. A new launch.json file will be created which tells Visual Studio code how to run and debug the application.
+In order to debug the application, you will need to open the Run and Debug (`Ctrl+Shift+D`) view. Once open you should see a link stating "create a launch.json file" which you will need to click. Select "Flask" from the Command Palette when presented. A new launch.json file will be created which tells Visual Studio code how to run and debug the application.
 
 To start debugging the application press `F5`. 
 
 To stop debugging press `Ctrl+C` in the terminal.
 
-# Debugging and Documentation
+# Testing and Documentation
 
 Once the application is running a Swagger UI page is available offering documentation and a way to test the API.
 
