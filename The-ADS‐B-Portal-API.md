@@ -45,7 +45,7 @@ You will next need to create a virtual environment in which the code will run. T
 
 The following packages need to be installed in order to fulfill dependencies. Run the following command from a terminal within Visual Studio Code in order to download and install these requirements.
 
-`pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
+`python -m pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
 
 > As development progresses the list of packages the project is dependent upon will grow so check back often!
 
