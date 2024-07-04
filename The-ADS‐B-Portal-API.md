@@ -57,7 +57,7 @@ To start debugging the application press `F5`.
 
 To stop debugging press `Ctrl+C` in the terminal.
 
-# Testing and Documentation
+### Testing and Documentation
 
 Once the application is running a Swagger UI page is available offering documentation and a way to test the API.
 
