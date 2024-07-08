@@ -45,7 +45,7 @@ You will next need to create a virtual environment in which the code will run. T
 
 The following packages need to be installed in order to fulfill dependencies. Run the following command in the terminal within Visual Studio Code in order to download and install these requirements.
 
-`python -m pip install flask marshmallow mysql-connector-python psycopg2 pyyaml`
+`python -m pip install flask flask-jwt-extended marshmallow mysql-connector-python psycopg2 pyyaml`
 
 > As development progresses the list of packages the project is dependent upon will grow so check back often!
 
@@ -62,3 +62,9 @@ To stop debugging press `Ctrl+C` in the terminal.
 Once the application is running a Swagger UI page is available offering documentation and a way to test the API.
 
 `http://127.0.0.1:5000/api/docs`
+
+## Authentication
+
+A rudimentary form of authentication has been added to the API. Authentication utilizes the use of JWT refresh and access tokens. In order to access endpoints not listed under the token tag you will first need to generate a refresh token using `http://127.0.0.1:5000/api/token/login`. This will generate both a refresh token as well as an access token. Passing the access token in the request header as `Authorization: Bearer <token>` will then allow the request to be fulfilled. When requesting a new access token using `http://127.0.0.1:5000/api/token/refresh` you will do the same but instead of passing the access token you will need to pass the refresh token which will result in a freshly minted access token being returned.
+
+> Keep in mind that at this time tokens can be generated without authenticating via username and password.
