@@ -22,3 +22,28 @@ git checkout portal
 ## IDE Setup (Visual Studio Code)
 
 Visual Studio Code can be downloaded free from [here](https://code.visualstudio.com/Download).
+
+### Install Node.js, Angular Language Service Extension, and Angular CLI 
+
+First install [Node.js](https://nodejs.org) for the platform on which you are developing. While installing Node.js make sure to install [npm](https://www.npmjs.com) as well. By default, npm is installed by the Node.js installer unless the option is unselected. Once installed check that Node.js and npm are installed and utilizing the proper version by running the following commands.
+
+```
+node --version
+npm --version
+```
+
+Open Visual Studio Code and open the folder containing the frontend code.
+
+`~/adsb-receiver/build/portal/frontend`
+
+To install the Angular Language Service which offers a better Angular editing experience visit the [Angular Language Service Extension Page](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template) on the Visual Studio Marketplace and click the install button. 
+
+Once you are ready to install the Angular CLI, open a Visual Studio Code open a terminal and execute the following command in order to install it.
+
+`npm install -g @angular/cli`
+
+After the Angular CLI is installed run the following command to install the packages currently utilized by the application.
+
+`npm install`
+
+You should now be able to run the application by executing the command `ng serve` then opening a web browser pointed to [http://localhost:4200](http://localhost:4200).
