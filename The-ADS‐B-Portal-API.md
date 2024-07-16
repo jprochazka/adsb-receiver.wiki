@@ -68,3 +68,11 @@ Once the application is running a Swagger UI page is available offering document
 A rudimentary form of authentication has been added to the API. Authentication is accomplished through the use of JWT refresh and access tokens. In order to access protected endpoints, you will first need to generate a refresh token using `http://127.0.0.1:5000/api/token/login`. This will generate both a refresh token as well as an access token. Passing the access token in the request header as `Authorization: Bearer <access_token>` when making a call to a protected endpoint will allow the request to be fulfilled. When requesting a new access token using `http://127.0.0.1:5000/api/token/refresh` you will need to pass the refresh token instead, `Authorization: Bearer <refresh_token>`. Doing so will result in a freshly minted access token being returned.
 
 > It is important to keep in mind that at this time refresh tokens can be generated without authenticating via username and password.
+
+## Scheduled Tasks
+
+The Python scripts responsible for gathering flight data from dump1090 and the database maintenance script are now part of the ADS-B Portal API project. These tasks are now scheduled and run by Flask-APScheduler instead of by crontab as they were in the past. These as well as any additional scripts which may be added in the future can be located in the ~/backend/jobs directory.
+
+The scheduler can be controlled via the API with endpoints residing at `http://127.0.0.1:5000/api/scheduler`.
+
+> Authentication is not set up at this time so access to many of the scheduler endpoints are denied at this time.
