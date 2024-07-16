@@ -47,3 +47,11 @@ After the Angular CLI is installed run the following command to install the pack
 `npm install`
 
 You should now be able to run the application by executing the command `ng serve` then opening a web browser pointed to [http://localhost:4200](http://localhost:4200).
+
+### Configure the Debugger
+
+The files needed to debug the application using Visual Studio Code are include in the repository. You may wish to modify `~/.vscode/launch.json` and change the lines which look like `"type": "chrome",` to something like such as `msedge` if you wish to use a browser other than `chrome` when debugging the application.
+
+To start debugging the application press `F5` which will build the application and launch Node.js before opening the specified browser which will load the page located at `http://localhost:4200`. 
+
+To stop debugging press `Ctrl+C` in the terminal.
