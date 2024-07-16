@@ -45,7 +45,7 @@ You will next need to create a virtual environment in which the code will run. T
 
 The following packages need to be installed in order to fulfill dependencies. Run the following command in the terminal within Visual Studio Code in order to download and install these requirements.
 
-`python -m pip install flask flask-jwt-extended marshmallow mysqlclient psycopg2 pyyaml`
+`python -m pip install flask Flask-APScheduler flask-jwt-extended marshmallow mysqlclient psycopg2 pyyaml`
 
 > As development progresses the list of packages the project is dependent upon will grow so check back often!
 
