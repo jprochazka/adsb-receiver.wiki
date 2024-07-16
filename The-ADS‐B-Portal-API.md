@@ -73,7 +73,7 @@ A rudimentary form of authentication has been added to the API. Authentication i
 
 The Python scripts responsible for gathering flight data from dump1090 and the database maintenance script are now part of the ADS-B Portal API project. These tasks are now scheduled and run by Flask-APScheduler instead of by crontab as they were in the past. These as well as any additional scripts which may be added in the future can be located in the ~/backend/jobs directory.
 
-The scheduler can be controlled via the API with endpoints residing at `http://127.0.0.1:5000/api/scheduler`.
+The scheduler can be controlled via the API using endpoints located within `http://127.0.0.1:5000/api/scheduler`.
 
 > Authentication has not been set up yet so access to many of the scheduler endpoints is currently denied.
 
