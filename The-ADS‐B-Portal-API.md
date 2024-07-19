@@ -1,6 +1,6 @@
 _**The ADS-B Portal API is currently in development.**_
 
-The ADS-B Portal API is the backend of the future version of the ADS-B Portal being developed using the Angular framework. It is meant to share data between an ADS-B Receiver installation and the ADS-B Portal frontend. _It should be noted that the ADS-B Receiver API is not being developed specifically for the ADS-B Portal frontend._ The API is being built to OpenAPI v3.1.0 specifications allowing developers to generate an SDK specific to many popular programming languages for use with your own custom or community driven frontend.
+The ADS-B Portal API is the backend of the future version of the ADS-B Portal being developed using the Angular framework. It is meant to share data between an ADS-B Receiver installation and the ADS-B Portal frontend. _It should be noted that the ADS-B Receiver API is not being developed specifically for the ADS-B Portal frontend._ The API is being built to OpenAPI v3.1.0 specifications allowing developers to generate an SDK specific to many popular programming languages for use with their own custom or community driven frontend.
 
 At this time the API currently exposes data currently available in the soon to be legacy PHP based ADS-B Receiver portal. As development progresses more data points will be made available via the API.
 
@@ -43,7 +43,7 @@ Open Visual Studio Code and open the folder containing the backend code.
 
 ### Create A Virtual Environment
 
-You will next need to create a virtual environment in which the code will run. To do so open the Command Palette (`Ctrl+Shift+P`) and start typing "Python: Create Environment" to search for the proper command. After locating the command click on it. You will then be asked to select an environment. Now select `Venv` from the list. After doing so you will be presented with a list of interpreters installed on your computer. Select `Python 3.12.x` from this list.
+You will need to create a virtual environment in which the code will run. To do so open the Command Palette (`Ctrl+Shift+P`) and start typing "Python: Create Environment" to search for the proper command. After locating the command click on it. You will then be asked to select an environment. Now select `Venv` from the list. After doing so you will be presented with a list of interpreters installed on your computer. Select `Python 3.12.x` from this list.
 
 ### Install Python Packages
 
@@ -55,6 +55,8 @@ The following packages need to be installed in order to fulfill dependencies. Ru
 
 > A requirement.txt file is now available to help automate the installation of pip packages needed to run the API.
 
+> You may need to exit then restart Visual Studio Code in order to properly install these packages into the environment you created.
+
 ### Configure the Debugger
 
 In order to debug the application, you will need to open the Run and Debug (`Ctrl+Shift+D`) view. Once open you should see a link stating "create a launch.json file" which you will need to click. Select "Flask" from the Command Palette when presented. A new launch.json file will be created which tells Visual Studio code how to run and debug the application.
@@ -63,11 +65,25 @@ To start debugging the application press `F5`.
 
 To stop debugging press `Ctrl+C` in the terminal.
 
-### Testing and Documentation
+### OpenAPI Documentation Via Swagger UI
 
 Once the application is running a Swagger UI page is available offering documentation and a way to test the API.
 
 `http://127.0.0.1:5000/api/docs`
+
+## Tests
+
+Contained within the `tests` directory is a series of Python files making use of pytest and coverage. In order to help ensure the ADS-B Portal API remains in working order, contributions to the project will require that these tests result in passing grades. This will be enforced via the utilization of GitHub Actions once v2.9 is released. New tests should be submitted for additional functionality when submitted.
+
+Test can be run via a number of commands.
+
+`pytest` or `coverage run -m pytest`
+
+If using coverage, a report on test coverage can be viewed by running the command `coverage report`.
+
+To generate an HTML representation of the coverage report run `coverage html` to generate a folder named `htmlcov` containing a detailed HTML representation of the coverage report.
+
+> If you wish to contribute and are new to testing don't be afraid to ask for help!
 
 ## Authentication
 
