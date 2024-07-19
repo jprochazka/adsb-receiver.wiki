@@ -53,6 +53,8 @@ The following packages need to be installed in order to fulfill dependencies. Ru
 
 > As development progresses the list of packages the project is dependent upon will grow so check back often!
 
+> A requirement.txt file is now available to help automate the installation of pip packages needed to run the API.
+
 ### Configure the Debugger
 
 In order to debug the application, you will need to open the Run and Debug (`Ctrl+Shift+D`) view. Once open you should see a link stating "create a launch.json file" which you will need to click. Select "Flask" from the Command Palette when presented. A new launch.json file will be created which tells Visual Studio code how to run and debug the application.
