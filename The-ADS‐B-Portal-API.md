@@ -83,4 +83,4 @@ The scheduler can be controlled via the API using endpoints located within `http
 
 > Authentication has not been set up yet so access to many of the scheduler endpoints is currently denied.
 
-> The scheduler endpoints are not yet documents in the OpenAPI specification as of this time.
+> The scheduler endpoints are not documents in the OpenAPI specification as of this time.
