@@ -1,8 +1,12 @@
 _**The ADS-B Portal API is currently in development.**_
 
-The ADS-B Portal API is the backend portion of the future version of the ADS-B Portal. It is meant to share data between the ADS-B Portal frontend as well as any other applications one wishes to develop to consume data gathered by the backend in regard to the ADS-B receiver on which it is installed. The API is being built to OpenAPI specifications so that an SDK can easily be generated to interface with the API using numerous programming languages.
+The ADS-B Portal API is the backend of the future version of the ADS-B Portal being developed using the Angular framework. It is meant to share data between an ADS-B Receiver installation and the ADS-B Portal frontend. _It should be noted that the ADS-B Receiver API is not being developed specifically for the ADS-B Portal frontend._ The API is being built to OpenAPI v3.1.0 specifications allowing developers to generate an SDK specific to many popular programming languages for use with your own custom or community driven frontend.
 
-> You can track development progress in the [portal branch](https://github.com/jprochazka/adsb-receiver/tree/portal) located in this repository. There is currently no automated installation script available for the API. In order to test the API, you will either need to set it up manually or run it in your favorite IDE.
+At this time the API currently exposes data currently available in the soon to be legacy PHP based ADS-B Receiver portal. As development progresses more data points will be made available via the API.
+
+The ADS-B Portal API will be released ahead of the ADS-B Portal frontend. The current ROADMAP makes the API available in the upcoming v2.9 release before the v3.0 release which will make the ADS-B Portal frontend available to the public.
+
+> Until it is officially released, development of the API can be tracked in the [portal branch](https://github.com/jprochazka/adsb-receiver/tree/portal) located in this repository. It should be noted that at this time there is no automated installation script available for the API. In order to test the API, you will either need to set it up manually or run it in your favorite IDE.
 
 # Developers
 
