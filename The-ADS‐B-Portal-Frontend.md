@@ -1,5 +1,7 @@
 _**The ADS-B Portal Frontend is currently in development.**_
 
+> Those wishing to develop their own frontend capable of consuming data provided by the ADS-B Portal API, there is an OpenAPI v3.1.0 Specification for the API available. This file will allow you to easily generate an SDK capable of communicating with API using many different languages from which you may choose from to develop your own frontend. The latest version of the specification is located [here](https://raw.githubusercontent.com/jprochazka/adsb-receiver/portal/build/portal/backend/backend/static/adsb_receiver_api_v1_oas3.yaml). More information on the ADS-B Portal API can be found in the [ADS-B Portal API wiki page](https://github.com/jprochazka/adsb-receiver/wiki/The-ADS%E2%80%90B-Portal-API). Keep in mind that at this time content contained within this page is evolving quickly as development on the API progresses.
+
 The ADS-B Portal is an Angular application meant to display data as well as allow administrators to manage the portal by interfacing with the ADS-B Portal API.
 
 The ADS-B Portal is being developed as a separate application from the ADS-B Portal API. This means the portal is able to run on different hardware than that on which the API application resides if one so wishes. This gives users the ability to relocate the portal as long as the ADS-B Portal API endpoints are accessible to the Internet or the private network on which the portal resides.
