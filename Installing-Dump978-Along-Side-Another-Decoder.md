@@ -28,6 +28,8 @@ pi@raspberrypi:~ $
 
 Once you have this information you can begin the installation.
 
+# Begin Installing Dump978
+
 ## Assigning The RTL-SDR Devices
 
 During the dump978 setup process if dump1090 is present you will be asked to specify which device is to be assigned to which decoder. When asked, assign the index or serial number of the RTL-SDR device connected to your 1090MHz antenna as the Dump1090 Dongle. Then assign the index or serial number of the RTL-SDR device connected to your 978MHz antenna as the Dump978 Dongle.
