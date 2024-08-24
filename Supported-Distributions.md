@@ -1,4 +1,4 @@
-This project attempts to supports all distributions based on the following Debian/Ubuntu versions.
+It is the goal of this project to supports all distributions based on the following Debian/Ubuntu versions.
 
 * Debian Bookworm
 * Debian Bullseye
