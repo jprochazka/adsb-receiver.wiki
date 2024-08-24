@@ -14,7 +14,7 @@ Official support is currently available for the following distributions.
 * Raspberry PI OS (Bookworm and Bullseye)
 * Ubuntu (Jammy Jellyfish, Focal Fossa and Noble Numbat)
 
-The goal of this project is to support as many distributions and architectures as possible without bloating the project to the point it is unmaintainable. If you encounter issues using any distribution based on any of the above Debian/Ubuntu versions which is not listed in the officially supported distributions list, feel free to open an issue being sure to include the name of the distribution, version, device architectures and details on the issue encountered.
+As stated above, the goal of this project is to support as many distributions and architectures as possible without bloating the project to the point it is unmaintainable. If you encounter issues using any distribution based on any of the above Debian/Ubuntu versions which is not listed in the officially supported distributions list, feel free to open an issue being sure to include the name of the distribution, version, device architectures and details on the issue encountered.
 
 Support for Debian/Ubuntu versions along with their associated child distributions ends once the release in question has reached "End of Life" in the case of Debian or "End of Standard Support" for Ubuntu releases.
 
