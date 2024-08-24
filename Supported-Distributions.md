@@ -6,7 +6,7 @@ It is the goal of this project to supports all distributions based on the follow
 * Ubuntu Jammy Jellyfish
 * Ubuntu Focal Fossa
 
-Official support currently available for the following distributions.
+Official support is currently available for the following distributions.
 
 * Armbian (Bookworm, Jammy and Noble)
 * Debian (Bookworm and Bullseye)
