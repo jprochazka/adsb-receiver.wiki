@@ -15,7 +15,7 @@ Support for Debian/Ubuntu versions along with their associated child distributio
 * Debian 11 "Bullseye": June 30th, 2028
 * Debian 12 "Bookworm": August 31st, 2026
 
-## Upcoming Ubuntu End of Standard Support
+## Upcoming Ubuntu End of Standard Support Dates
 
 * Ubuntu 24.04 LTS "Noble Numbat":    June 2029
 * Ubuntu 22.04 LTS "Jammy Jellyfish": June 2027
