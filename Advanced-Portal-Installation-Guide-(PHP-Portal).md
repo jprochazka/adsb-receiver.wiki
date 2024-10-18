@@ -71,4 +71,4 @@ Once the installation scripts have completed their task a URL will be given whic
 
 To complete setup enter the data which you supplied during the setup process into the webpage at the link provided being sure to select the proper data storage option along with the information you supplied during setup and you are all set!
 
-![image](https://github.com/user-attachments/assets/abc76cfd-1a24-44b1-beee-665cf5736e32)
+![image](https://github.com/user-attachments/assets/4cacd968-245a-4aba-ae60-97a182d0ec5d)
