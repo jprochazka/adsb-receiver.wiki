@@ -12,9 +12,12 @@ Official support is currently available for the following distributions.
 * Debian (Bookworm and Bullseye)
 * DietPi (Bookworm and Bullseye)
 * Raspberry PI OS (Bookworm and Bullseye)
-* Ubuntu (Jammy Jellyfish, Focal Fossa and Noble Numbat)
+* Ubuntu (Jammy Jellyfish, Focal Fossa and Noble Numbat*)
 
 As stated above, the goal of this project is to support as many distributions and architectures as possible without bloating the project to the point it is unmaintainable. If you encounter issues using any distribution based on any of the above Debian/Ubuntu versions which is not listed in the officially supported distributions list, feel free to open an issue being sure to include the name of the distribution, version, device architectures and details on the issue encountered.
+
+
+_* Please note that at this time Noble Numbat support requires the use of a piaware_build fork which I created._
 
 # End of Life
 
