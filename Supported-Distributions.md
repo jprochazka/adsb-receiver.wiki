@@ -19,29 +19,29 @@ As stated above, the goal of this project is to support as many distributions an
 
 _* Please note that at this time Noble Numbat support requires the use of a piaware_build fork which I created._
 
-# End of Life
+## End of Life
 
 Support for Debian/Ubuntu versions along with their associated child distributions ends once the release in question has reached "End of Life" in the case of Debian or "End of Standard Support" for Ubuntu releases.
 
-## Debian End of Life Dates
+### Debian End of Life Dates
 
 * Debian 11 "Bullseye": June 30th, 2028
 * Debian 12 "Bookworm": August 31st, 2026
 
-## Ubuntu End of Standard Support Dates
+### Ubuntu End of Standard Support Dates
 
 * Ubuntu 24.04 LTS "Noble Numbat":    June 2029
 * Ubuntu 22.04 LTS "Jammy Jellyfish": June 2027
 * Ubuntu 20.04 LTS "Focal Fossa":     April 2025
 
-# Unsupported Current Soon to Be Released Versions
+## Unsupported Current and Soon to Be Released Versions
 
 There are times when current releases are not yet supported due to multiple reasons one such reason being third party software support. Most beta quality releases are also generally not supported until they are official released as stable products. Plans to support the following releases will be added once they meet the requirements.
 
-## Unsupported at this Time
+### Unsupported at this Time
 
 * Ubuntu 24.10 Oracular Oriole _(awaiting dummp1090-fa and piaware_builder support)_
 
-## Upcoming Releases
+### Upcoming Releases
 
 * Debian Trixie
