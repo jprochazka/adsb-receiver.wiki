@@ -34,7 +34,7 @@ _Be sure to note the users, passwords and names supplied. You will need these to
 
 #### Locally Hosted Database
 
-* A MySQL user with administrative privileges such as root.
+* A MySQL user with administrative privileges generally root.
 * The password for the administrative/root MySQL user.
 * The name of the database which will be used.
 * A user which the portal will use to interact with the database.
