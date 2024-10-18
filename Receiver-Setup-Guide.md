@@ -22,7 +22,7 @@ Simply execute the installation script found in the adsb-receiver directory. You
 
 ## Portal setup...
 
-Detailed information on setting up the portal with advanced features can be found [here](https://github.com/jprochazka/adsb-receiver/wiki/Advanced-Portal-Installation-Guide-(PHP-Portal)).
+_Detailed information on setting up the portal with advanced features can be found [here](https://github.com/jprochazka/adsb-receiver/wiki/Advanced-Portal-Installation-Guide-(PHP-Portal))._
 
 This step pertains to both fresh installations as well as when updating an existing installation. After running the portal installation scripts you will need to complete the portal setup process by visiting the following web address.
 
