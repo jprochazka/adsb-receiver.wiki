@@ -40,7 +40,7 @@ There are times when current releases are not yet supported due to multiple reas
 
 ### Unsupported at this Time
 
-* Ubuntu 24.10 Oracular Oriole _(awaiting dummp1090-fa and piaware_builder support)_
+* Ubuntu 24.10 Oracular Oriole _(awaiting dump1090-fa and piaware_builder support)_
 
 ### Upcoming Releases
 
