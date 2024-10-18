@@ -37,12 +37,10 @@ _Be sure to note the users, passwords and names supplied. You will need these to
 In order to setup MySQL and create the database and user the scripts will ask you for the following information.
 
 * A MySQL user with administrative privileges generally root.
-* The password for the administrative/root MySQL user.
+* The password for the root MySQL user.
 * The name of the database which will be used.
 * A user which the portal will use to interact with the database.
 * The password for the MySQL user which will interact with the database.
-
-The administrative/root user will be used to create both the database and user which the portal will use when interacting with the database.
 
 After being asked for the above information the installation process will begin. At some point during the automated installation process a script named `mysql_secure_installation` will be executed. You will be asked to supply the root password after which it is up to you to answer the remaining questions as you see fit. Generally excepting all the default answers is fine.
 
