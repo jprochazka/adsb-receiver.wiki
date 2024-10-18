@@ -18,8 +18,6 @@ Start by using the steps outlined in the README.md file to begin ADS-B Receiver 
 
 You will need to supply various settings and options when installing the portals advanced features depending on the software you would like the portal to use. In this section I will guide you through the different data points you will be asked to supply in order to complete the setup process. In order to execute the portal setup scripts you will need to answer yes when presented the option to install the portal which is displayed after the feeder installation options.
 
-![image](https://github.com/user-attachments/assets/2d9d118c-2cd1-429e-b274-8c267a5633d2)
-
 During the portal setup process, you will be asked to select whether or not you wish to install the portal's advanced features. If you are reading this it is safe to say you will want to select yes to enable these features.
 
 ![image](https://github.com/user-attachments/assets/a5b5a2fc-c160-4808-910f-da137b1752c0)
