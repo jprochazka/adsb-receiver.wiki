@@ -34,6 +34,8 @@ _Be sure to note the users, passwords and names supplied. You will need these to
 
 #### Locally Hosted Database
 
+In order to setup MySQL and create the database and user the scripts will ask you for the following information.
+
 * A MySQL user with administrative privileges generally root.
 * The password for the administrative/root MySQL user.
 * The name of the database which will be used.
