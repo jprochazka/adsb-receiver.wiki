@@ -2,7 +2,7 @@
 
 A script is available to automate the backup process.
 
-`adsb-receiver/bash/tools/portal_backup.sh`
+`~/adsb-receiver/bash/tools/portal_backup.sh`
 
 However, if you would like to manually backup your data...
 
